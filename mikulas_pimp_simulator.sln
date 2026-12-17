@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mikulas_pimp_simulator", "mikulas_pimp_simulator\mikulas_pimp_simulator.csproj", "{3967A17E-C642-4F6A-9014-84626036410A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3967A17E-C642-4F6A-9014-84626036410A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3967A17E-C642-4F6A-9014-84626036410A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3967A17E-C642-4F6A-9014-84626036410A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3967A17E-C642-4F6A-9014-84626036410A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {231A7B3F-2A69-43B3-9494-5707F4FD00A7}
+	EndGlobalSection
+EndGlobal

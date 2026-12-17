@@ -1,0 +1,44 @@
+﻿<Window x:Class="mikulas_pimp_simulator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:mikulas_pimp_simulator"
+        mc:Ignorable="d"
+        Title="Mikulás rénszarvas-Nyilvántartó++" Height="550" Width="900" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Label Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="0" Content="Mikulás rénszarvas-Nyilvántartó++"/>
+        
+        <Grid Grid.Row="1" Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+            <Label Grid.Row="0" Content="Rénszarvasok"/>
+            <ListBox Grid.Row="1" ItemsSource="{Binding Reindeerlist}" SelectedItem="{Binding SelectedItem}" SelectionMode="Single"/>
+            <Label Grid.Row="2" Content="darab"/>
+        </Grid>
+        <StackPanel Grid.Row="1" Grid.Column="1">
+            <Label Content="Rénszarvasokkeresése"/>
+            
+            <Separator/>
+            <Label Content="Új Rénszarvas"/>
+            <TextBox Text="{Binding NewItem, UpdateSourceTrigger=PropertyChanged}"/>
+            <Button Content="Add" Command="{Binding AddCommand}" Background="#FF02E206"/>
+
+            <Separator/>
+            <Button Content="Remove" Command="{Binding DeleteCommand}" Background="Red" />
+            <Button Content="DeletAll" Command="{Binding ClearCommand}" Background="Black" Foreground="Red" />
+        </StackPanel>
+
+    </Grid>
+</Window>
